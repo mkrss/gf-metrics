@@ -2,6 +2,7 @@ package metrics
 
 import (
 	"fmt"
+
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/jxo-me/gf-metrics/bloom"
 	"github.com/pkg/errors"

@@ -1,9 +1,10 @@
 package metrics
 
 import (
-	"github.com/gogf/gf/v2/net/ghttp"
 	"strconv"
 	"time"
+
+	"github.com/gogf/gf/v2/net/ghttp"
 )
 
 // Middleware as Gf monitor middleware.
