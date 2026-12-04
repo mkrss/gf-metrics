@@ -5,7 +5,7 @@ import (
 
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
-	"github.com/jxo-me/gf-metrics"
+	"github.com/mkrss/gf-metrics"
 )
 
 func main() {

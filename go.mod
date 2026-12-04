@@ -1,4 +1,4 @@
-module github.com/jxo-me/gf-metrics
+module github.com/mkrss/gf-metrics
 
 go 1.26.0
 
